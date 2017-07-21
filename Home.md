@@ -5,6 +5,11 @@
 + https://www.cs.famaf.unc.edu.ar/~laura/shallowdisc4summ/
 + https://www.cs.famaf.unc.edu.ar/~laura/publications/
 
+http://aima.cs.berkeley.edu/
+http://www.cs.ubc.ca/~poole/aibook/2e/html/ArtInt2e.html
+http://www.cs.ubc.ca/~poole/aibook/
+http://www.lsi.upc.es/~bejar/ia/material/teoria/ApuntesIA.pdf
+
 Viernes 28/07 a las 17 hs
 Conferencia Plenaria: "Aprendiendo a representar lenguaje natural en la era del deep learning"
     Laura Alonso Alemany
