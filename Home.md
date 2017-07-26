@@ -18,3 +18,4 @@ Conferencia Plenaria: "Aprendiendo a representar lenguaje natural en la era del 
     Universidad Nacional de Córdoba
     https://www.cs.famaf.unc.edu.ar/~laura/
 
+https://blog.algorithmia.com/introduction-natural-language-processing-nlp/
