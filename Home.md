@@ -19,3 +19,4 @@ Conferencia Plenaria: "Aprendiendo a representar lenguaje natural en la era del 
     https://www.cs.famaf.unc.edu.ar/~laura/
 
 https://blog.algorithmia.com/introduction-natural-language-processing-nlp/
+https://research.googleblog.com/2016/05/announcing-syntaxnet-worlds-most.html
