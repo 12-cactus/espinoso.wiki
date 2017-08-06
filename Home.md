@@ -1,3 +1,7 @@
+# Telegram Bots Stuffs
+
+- [Display Commands](https://stackoverflow.com/questions/34457568/how-to-show-options-in-telegram-bot)
+
 # Machine Learning
 
 ## Algunos Recursos
