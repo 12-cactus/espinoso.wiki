@@ -25,7 +25,7 @@ Alias Sir Demian. Peleador nato. Me gusta discutir de lo que sea con cualquier p
 Ultra K. Alias Markos. Jajajaja. Cactus y Pino por igual. Jajaja. Hincha del Real Madrid. Jajajaja. Respondo a destiempo. Jajajaja
 
 ### El Viejo Wyry
-Aka Dan Wyry. Me gusta generar suspenso cuando cuento cosas. Estuve un año viviendo en china. Chico Zen. Mi baño no tiene llave. Padre adoptivo de Espinoso. Programo el guaraní en castellano y pongo muchos comentarios.
+Me gusta generar suspenso cuando cuento cosas. Estuve un año viviendo en china. Chico Zen. Mi baño no tiene llave. Padre adoptivo de Espinoso. Programo el guaraní en castellano y pongo muchos comentarios.
 
 ### Maricruz Gil
 Mother of Cactus. Bunker oficial cactusero. Los odio a todos. Macri Gato. Estudio fotografía para sacarle fotos a mi gato. Hago Tai Chi. Platónicamente enamorada de niñita. Tuve un amor de verano con mi sillón. Playstation o muerte. Soy la que más se banca al rompehuevos de Facu. Los odio a todos
