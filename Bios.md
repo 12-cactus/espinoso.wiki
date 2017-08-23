@@ -6,8 +6,8 @@ La loca de los gatos. Te deja sin pilas. Sabe manejar cuchillos. Al toque perro.
 ### Facundo Vigo
 Salchicha. Maybe. Dan me entrega la cola. Zoy Zisadmin.
 
-### Leandro Di Lorenzo
-Rompe huevos profesional, Quisquilloso, PHPero a full. Tengo el  'no' por default. Te cambio tu código. Justificame porque no usar ifs. Me gusta discutir. Me gusta corregir. Falto de matrimillas. Alan ponete a codear. Internet funciona de pedo. First of his kind.
+### Rompe huevos profesional
+Quisquilloso, PHPero a full. Tengo el  'no' por default. Te cambio tu código. Justificame porque no usar ifs. Me gusta discutir. Me gusta corregir. Falto de matrimillas. Alan ponete a codear. Internet funciona de pedo. First of his kind.
 
 ### Alan Matkorski
 Los algoritmos no me llevan a NY. Lo hago por dinero. Colleciono fotos fálicas. Soy el que puso la semillita de Espinoso. Laravel o muerte
@@ -19,7 +19,7 @@ Smalltalk como pensamiento feliz. Quiero ser la puta de Facu. Le comí la boca a
 Tengo rastas y vivo en Madryn. Hice la impresora 3D que damián vendió y se quedó con mi dinero. Hago cerveza artesanal. Tengo rastas. Vivo en Madryn.
 
 ### Sir Demian
-Alias Sir Demian. Peleador nato. Me gusta discutir de lo que sea con cualquier persona. Me gusta hacer enojar a los pibes del centro de estudiantes. Gran contador de anécdotas. Experto en amenazar por mail. Hago impresoras 3D. Padawan de Agus GS. Cuando sea grande quiero ser como Dante. Si me conviene banco cualquier punto de vista aunque sepa que es el equivocado. Soy un rompehuevos.
+Peleador nato. Me gusta discutir de lo que sea con cualquier persona. Me gusta hacer enojar a los pibes del centro de estudiantes. Gran contador de anécdotas. Experto en amenazar por mail. Hago impresoras 3D. Padawan de Agus GS. Cuando sea grande quiero ser como Dante. Si me conviene banco cualquier punto de vista aunque sepa que es el equivocado. Soy un rompehuevos.
 
 ### Marcos Alvarenga
 Ultra K. Alias Markos. Jajajaja. Cactus y Pino por igual. Jajaja. Hincha del Real Madrid. Jajajaja. Respondo a destiempo. Jajajaja
