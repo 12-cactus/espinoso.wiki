@@ -1,6 +1,6 @@
 # Bios
 
-### Inés Sosa
+### Niñita
 La loca de los gatos. Te deja sin pilas. Sabe manejar cuchillos. Al toque perro. Smalltalk o muerte
 
 ### Facundo Vigo
@@ -18,13 +18,13 @@ Smalltalk como pensamiento feliz. Quiero ser la puta de Facu. Le comí la boca a
 ### Pablo Sabaliuskas
 Tengo rastas y vivo en Madryn. Hice la impresora 3D que damián vendió y se quedó con mi dinero. Hago cerveza artesanal. Tengo rastas. Vivo en Madryn.
 
-### Damián Rigazio
+### Sir Demian
 Alias Sir Demian. Peleador nato. Me gusta discutir de lo que sea con cualquier persona. Me gusta hacer enojar a los pibes del centro de estudiantes. Gran contador de anécdotas. Experto en amenazar por mail. Hago impresoras 3D. Padawan de Agus GS. Cuando sea grande quiero ser como Dante. Si me conviene banco cualquier punto de vista aunque sepa que es el equivocado. Soy un rompehuevos.
 
 ### Marcos Alvarenga
 Ultra K. Alias Markos. Jajajaja. Cactus y Pino por igual. Jajaja. Hincha del Real Madrid. Jajajaja. Respondo a destiempo. Jajajaja
 
-### Daniel  Wyrytosky
+### El Viejo Wyry
 Aka Dan Wyry. Me gusta generar suspenso cuando cuento cosas. Estuve un año viviendo en china. Chico Zen. Mi baño no tiene llave. Padre adoptivo de Espinoso. Programo el guaraní en castellano y pongo muchos comentarios.
 
 ### Maricruz Gil
