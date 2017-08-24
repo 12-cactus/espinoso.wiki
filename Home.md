@@ -23,7 +23,8 @@
 - https://www.analyticsvidhya.com/blog/2015/10/read-books-for-beginners-machine-learning-artificial-intelligence/
 
 
-# programming languages
-
-http://lambda-the-ultimate.org/
+## Teoría de lenguajes de programación 
+#### (nada que ver con Espinoso) 
+- http://lambda-the-ultimate.org/
+- http://www.cs.toronto.edu/~sme/presentations/cat101.pdf (Intro a teoría de categorías bien simple)
 
