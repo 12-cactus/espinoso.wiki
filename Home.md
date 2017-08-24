@@ -21,3 +21,9 @@
 ## Libros
 
 - https://www.analyticsvidhya.com/blog/2015/10/read-books-for-beginners-machine-learning-artificial-intelligence/
+
+
+# programming languages
+
+http://lambda-the-ultimate.org/
+
