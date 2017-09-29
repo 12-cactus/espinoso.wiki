@@ -27,7 +27,7 @@ Ultra K. Alias Markos. Jajajaja. Cactus y Pino por igual. Jajaja. Hincha del Rea
 ### El Viejo Wyry
 Me gusta generar suspenso cuando cuento cosas. Estuve un año viviendo en china. Chico Zen. Mi baño no tiene llave. Padre adoptivo de Espinoso. Programo el guaraní en castellano y pongo muchos comentarios.
 
-### Maricruz Gil
+### Bubi Curvas
 Mother of Cactus. Bunker oficial cactusero. Los odio a todos. Macri Gato. Estudio fotografía para sacarle fotos a mi gato. Hago Tai Chi. Platónicamente enamorada de niñita. Tuve un amor de verano con mi sillón. Playstation o muerte. Soy la que más se banca al rompehuevos de Facu. Los odio a todos
 
 ### Agustín García Smith
