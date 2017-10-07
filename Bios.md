@@ -15,11 +15,17 @@ Los algoritmos no me llevan a NY. Lo hago por dinero. Colleciono fotos fálicas.
 ### Pipi Piorno
 Smalltalk como pensamiento feliz. Quiero ser la puta de Facu. Le comí la boca al machimbre de niñita. Me gusta Smalltalk. Lo que no es Smalltalk es una caca. Amo las salidas de chicas
 
+Posible remera:
+- Smalltalk o muerte
+
 ### Pablo Sabaliuskas
 Tengo rastas y vivo en Madryn. Hice la impresora 3D que damián vendió y se quedó con mi dinero. Hago cerveza artesanal. Tengo rastas. Vivo en Madryn.
 
 ### Sir Demian
 Peleador nato. Me gusta discutir de lo que sea con cualquier persona. Me gusta hacer enojar a los pibes del centro de estudiantes. Gran contador de anécdotas. Experto en amenazar por mail. Hago impresoras 3D. Padawan de Agus GS. Cuando sea grande quiero ser como Dante. Si me conviene banco cualquier punto de vista aunque sepa que es el equivocado. Soy un rompehuevos.
+
+Posible remera:
+- Spoiler Man
 
 ### Marcos Alvarenga
 Ultra K. Alias Markos. Jajajaja. Cactus y Pino por igual. Jajaja. Hincha del Real Madrid. Jajajaja. Respondo a destiempo. Jajajaja
@@ -27,13 +33,17 @@ Ultra K. Alias Markos. Jajajaja. Cactus y Pino por igual. Jajaja. Hincha del Rea
 ### El Viejo Wyry
 Me gusta generar suspenso cuando cuento cosas. Estuve un año viviendo en china. Chico Zen. Mi baño no tiene llave. Padre adoptivo de Espinoso. Programo el guaraní en castellano y pongo muchos comentarios.
 
+Posible remera:
+- (Pattern|Matching)
+- Si me aprueba le rayo el auto
+
 ### Bubi Curvas
 Mother of Cactus. Bunker oficial cactusero. Los odio a todos. Macri Gato. Estudio fotografía para sacarle fotos a mi gato. Hago Tai Chi. Platónicamente enamorada de niñita. Tuve un amor de verano con mi sillón. Playstation o muerte. Soy la que más se banca al rompehuevos de Facu. Los odio a todos
 
 ### Agustín García Smith
 Tengo el mejor apellido de todos los tiempos. Hay que tirar una bomba y empezar de cero. Lo único viable es la Anarquía. Muerte al capitalismo. Trabajo en una empresa capitalista. Pero tienen bike parking. No tengo bici. Me gusta el vino y el whisky. Tengo parrilla nueva. Si no hacés tests no te mergeo el pull request. Muerte al capital
 
-### Analía Redonda
+### Anita Amarillita Redonda
 Culo favorito de Fidel. Pintó y me voy. Pintó y vuelvo. Muerte a Dubor. Muerte a Objetos 3. Muerte a todos. Pocas pulgas (muy pocas). Tamaño pulga. Ama a los minions.
 
 ### Espinoso
