@@ -27,6 +27,15 @@ Peleador nato. Me gusta discutir de lo que sea con cualquier persona. Me gusta h
 Posible remera:
 - Spoiler Man
 
+Cuenta regresiva:
+
+- Desarollo
+- Ingenieria
+- Interfaces
+- Optativa (Obj3?)
+- TIP
+- Inglés 1 y 2
+
 ### Markos
 Ultra K. Jajajaja. Cactus y Pino por igual. Jajaja. Hincha del Real Madrid. Jajajaja. Respondo a destiempo. Jajajaja
 
