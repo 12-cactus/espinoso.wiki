@@ -28,3 +28,7 @@
 - http://lambda-the-ultimate.org/
 - http://www.cs.toronto.edu/~sme/presentations/cat101.pdf (Intro a teoría de categorías bien simple)
 
+
+## Referencias para poder usar los Emojis
+- https://github.com/spatie/emoji/blob/master/src/Emoji.php
+- http://unicode.org/emoji/charts/full-emoji-list.html
