@@ -35,9 +35,9 @@
 
 ## Correo
 + user: espinoso.cactus@gmail.com
-+ pass: 12cactus21
++ pass: bubiCurvas
 
 ## Instagram
 + mail: espinoso.cactus@gmail.com
 + user: espinoso.cactus
-+ pass: 12cactus21
++ pass: bubiCurvas
