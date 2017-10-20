@@ -32,3 +32,12 @@
 ## Referencias para poder usar los Emojis
 - https://github.com/spatie/emoji/blob/master/src/Emoji.php
 - http://unicode.org/emoji/charts/full-emoji-list.html
+
+## Correo
+user: espinoso.cactus@gmail.com
+pass: 12cactus21
+
+## Instagram
+mail: espinoso.cactus@gmail.com
+user: espinoso.cactus
+pass: 12cactus21
