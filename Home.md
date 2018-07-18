@@ -1,55 +1,133 @@
 # Funcionalidades de Espinoso
-( Próximamente: Descripción detallada de cada una )
 
-* **[espi] #tag <text>**
-**[espi] list|listar|show|ver #tag**
-**[espi] tags**
-**[espi] clean|clear|limpiar|vaciar #tag**
+
+* **[espi] _#tag texto_**
+
+  **[espi] list|listar|show|ver #tag**
+
+  **[espi] tags**
+
+  **[espi] clean|clear|limpiar|vaciar #tag**
    cosas con los tags
 
+
 * **espi cine**
-   te muestro que hay para ver en el cine y ponerla
 
-* **[espi] clima este lunes**|martes|...
-   está medio choto esto...
+   Espinoso te muestra las películas que se encuentran en cartelera en el cine.
 
-* **espi feriados [cantidad]**
-   feriados para rascarse la pelusa
 
-* **[espi] get|set key [value]**
-   Get-Set, yo solo quiero ser del Get-Set
+* **[espi] clima este _diaDeLaSemana_**
 
-* **gg <cosa a buscar>**
-   Googleanding... 
+   Te comenta como va a estar el clima en próximo día de la semana indicado
 
-* **[espi] gsm <lugar>**
-   te tiro un mapa... tiene algunos params pero me da paja decírtelos
 
-* **gt <cosa a traducir>**
-   Traductor
+* **espi feriados**
 
-* **espi help|ayuda|aiiiuuda**
-   muestra cosas que entiendo
+   Te retorna los feriados Argentinos para el año en curso. Te detalla si es puente, trasladable o inamovible y te 
+   calcula los días que faltan para el mismo.
 
-* **[espi] ig username [last|pos:n]**
-   y... fijate
+   **espi feriados [cantidad]**
 
-* **espi imdb|movie|peli|serie|tv <cosa a buscar>**
-   busco pelis y series, vieja!
+   Si no queres ver la lista completa de feriados de todo el año, podes indicarle a Espinoso una cantidad, y te trae por ejemplo los próximos 3 feriados por venir.
 
-* **[espi] info <cosa a buscar>**
-   trato de traer data
 
-* **espi issues [texto a buscar]|[cantidad]**
-   lista los issues
-* **espi issue <title> [\n<content>]**
-   crea uno nuevo
+* **[espi] get|set _clave valor_**
+
+  Esto funciona como una variable, pero si no tenes ni idea de que es eso te damos un ejemplo:
+
+   Le envias: Espi set verdulería papa, tomate
+
+  De esta manera te estás guardando el valor "papa, tomate" espi te va a responder que ya lo pudo guardar. Para consultarlo lo que tenes que hacer es:
+
+  Le envias: Espi get verdulería
+
+  retorna: papa, tomate
+
+
+* **gg _cosaABuscar_**
+
+   Te muestra los primeros diez resultados que te retornaría Google
+
+
+* **[espi] gsm _lugar_**
+
+   Te tiro un mapa... tiene algunos params pero me da paja decírtelos
+
+
+* **gt _cosaATraducir_**
+
+   Espinoso es tan groso que puede hacerte traducciones. El idioma por defecto al que te va a traducir es el español, pero puede recibir cualquier idioma y va a intentar buscarle una traducción.
+
+   Ejemplos:
+
+   Le envias: gt hello
+
+   retorna: Hola
+
+   Le envias: gt Hochschule
+
+   retorna: universidad
+
+   Termino que se encuentra en Alemán.
+
+
+* **espi help**
+
+  **espi ayuda**
+
+  **espi aiiiuuda**
+
+   Te muestra una ayuda rápida de las funcionalidades basicas de Espinoso
+
+
+* **espi imdb _cosaABuscar_**
+
+  **espi movie _cosaABuscar_**
+
+  **espi peli _cosaABuscar_**
+
+  **espi serie _cosaABuscar_**
+
+  **espi tv _cosaABuscar_**
+
+   Te busca foto y descripción de la serie o película que le pidas buscar.
+
+
+* **[espi] info _cosaABuscar_**
+
+   Muestra una imagen y pequeña descripción de lo que le pediste que busque
+
+  **espi issue _titulo _[\n _contenido_]**
+   
+  Si no tenes ganas de entrar en el repositorio, espinoso te puede crear el issue para que nos llegué a los desarrolladores. Solo te pedimos por favor ser lo más descriptivo posible.
+
+
+* **espi issues**
+
+   Te muestra todos los problemas que tiene levantado espinoso
+  
+  **espi issues [_textoABuscar_]**
+
+  Te filtra dentro de la lista de issues en cual se menciona el texto a buscar
+
+  **espi issues [cantidad]**
+
+  Podes acotar la lista de issues que te muestra espinoso agregándole la cantidad
+
 
 * **[espi] send me nudes**
-   no sé, fijate
+
+  Espinoso te manda saludos
+
 * Gifs varios
-* Stickers 
+ 
+  Este lo vas a tener que ir descubriendo vos...
+
 * Respuesta a mensajes claves
+
+  Este lo vas a tener que ir descubriendo vos...
+
+
 
 # Telegram Bots Stuffs
 
