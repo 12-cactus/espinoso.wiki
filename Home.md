@@ -126,15 +126,15 @@
 
   Agrego un item al tag mencionado. Si el tag no existe, lo crea
 
-  **[espi] list|listar|show|ver _#tag_**
+* **[espi] list|listar|show|ver _#tag_**
 
    Te muestra los items dentro del tag especifico
 
-  **[espi] tags**
+* **[espi] tags**
 
   Te lista los tags que se encuentran creados
 
-  **[espi] clean|clear|limpiar|vaciar _#tag_**
+* **[espi] clean|clear|limpiar|vaciar _#tag_**
 
    Elimina todos los items dentro del tag que estas especificando
 
