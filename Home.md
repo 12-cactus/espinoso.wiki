@@ -1,16 +1,5 @@
 # Funcionalidades de Espinoso
 
-
-* **[espi] _#tag texto_**
-
-  **[espi] list|listar|show|ver #tag**
-
-  **[espi] tags**
-
-  **[espi] clean|clear|limpiar|vaciar #tag**
-   cosas con los tags
-
-
 * **espi cine**
 
    Espinoso te muestra las películas que se encuentran en cartelera en el cine.
@@ -26,7 +15,7 @@
    Te retorna los feriados Argentinos para el año en curso. Te detalla si es puente, trasladable o inamovible y te 
    calcula los días que faltan para el mismo.
 
-   **espi feriados [cantidad]**
+*  **espi feriados [cantidad]**
 
    Si no queres ver la lista completa de feriados de todo el año, podes indicarle a Espinoso una cantidad, y te trae por ejemplo los próximos 3 feriados por venir.
 
@@ -51,7 +40,7 @@
 
 * **[espi] gsm _lugar_**
 
-   Te tiro un mapa... tiene algunos params pero me da paja decírtelos
+   Te responde con un mapa del lugar
 
 
 * **gt _cosaATraducir_**
@@ -97,23 +86,6 @@
 
    Muestra una imagen y pequeña descripción de lo que le pediste que busque
 
-  **espi issue _titulo _[\n _contenido_]**
-   
-  Si no tenes ganas de entrar en el repositorio, espinoso te puede crear el issue para que nos llegué a los desarrolladores. Solo te pedimos por favor ser lo más descriptivo posible.
-
-
-* **espi issues**
-
-   Te muestra todos los problemas que tiene levantado espinoso
-  
-  **espi issues [_textoABuscar_]**
-
-  Te filtra dentro de la lista de issues en cual se menciona el texto a buscar
-
-  **espi issues [cantidad]**
-
-  Podes acotar la lista de issues que te muestra espinoso agregándole la cantidad
-
 
 * **[espi] send me nudes**
 
@@ -126,6 +98,46 @@
 * Respuesta a mensajes claves
 
   Este lo vas a tener que ir descubriendo vos...
+
+
+## Issues
+
+* **espi issue _titulo_ [\n _contenido_]**
+   
+  Si no tenes ganas de entrar en el repositorio, espinoso te puede crear el issue para que nos llegué a los desarrolladores. Solo te pedimos por favor ser lo más descriptivo posible.
+
+
+* **espi issues**
+
+   Te muestra todos los problemas que tiene levantado espinoso
+  
+* **espi issues [_textoABuscar_]**
+
+  Te filtra dentro de la lista de issues en cual se menciona el texto a buscar
+
+* **espi issues [cantidad]**
+
+  Podes acotar la lista de issues que te muestra espinoso agregándole la cantidad
+
+
+## Tags
+
+* **[espi] _#tag texto_**
+
+  Agrego un item al tag mencionado. Si el tag no existe, lo crea
+
+  **[espi] list|listar|show|ver _#tag_**
+
+   Te muestra los items dentro del tag especifico
+
+  **[espi] tags**
+
+  Te lista los tags que se encuentran creados
+
+  **[espi] clean|clear|limpiar|vaciar _#tag_**
+
+   Elimina todos los items dentro del tag que estas especificando
+
 
 
 
