@@ -30,9 +30,9 @@ Posible remera:
 Cuenta regresiva:
 
 - Desarollo
-- Ingenieria
-- Interfaces
-- Optativa (Obj3?)
+- Ingenieria DONE
+- Interfaces DONE
+- Optativa (sale Obj3 entra videoJuegos)
 - TIP
 - Inglés 1 y 2
 
