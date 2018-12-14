@@ -42,19 +42,8 @@ Ultra K. Jajajaja. Cactus y Pino por igual. Jajaja. Hincha del Real Madrid. Jaja
 ### El Viejo Wyry
 Me gusta generar suspenso cuando cuento cosas. Estuve un año viviendo en china. Chico Zen. Mi baño no tiene llave. Padre adoptivo de Espinoso. Programo el guaraní en castellano y pongo muchos comentarios.
 
-Posible remera:
-- (Pattern|Matching)
-- Si me aprueba le rayo el auto
-
 ### Bubi Curvas
 Mother of Cactus. Bunker oficial cactusero. Los odio a todos. Macri Gato. Estudio fotografía para sacarle fotos a mi gato. Hago Tai Chi. Platónicamente enamorada de niñita. Tuve un amor de verano con mi sillón. Playstation o muerte. Soy la que más se banca al rompehuevos de Facu. Los odio a todos.
-
-Cuenta regresiva:
-
-- Desarollo
-- Ingenieria
-- Optativa
-- TIP
 
 ### Bombita Smith
 Hay que tirar una bomba y empezar de cero. Lo único viable es la Anarquía. Muerte al capitalismo. Trabajo en una empresa capitalista. Pero tienen bike parking. No tengo bici. Me gusta el vino y el whisky. Tengo parrilla nueva. Si no hacés tests no te mergeo el pul rekés. Muerte al capital.
