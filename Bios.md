@@ -19,7 +19,7 @@ Posible remera:
 - Smalltalk o muerte
 
 ### Rastaman
-Tengo rastas y vivo en Madryn. Hice la impresora 3D que damián vendió y se quedó con mi dinero. Hago cerveza artesanal. Tengo rastas. Vivo en Madryn.
+Ya no tengo rastas y ni vivo en Madryn. Hice la impresora 3D que damián vendió y se quedó con mi dinero. Hago cerveza artesanal. OH POR DIOS. Hagamos un asado en la unq. Necesito que empiecen las clases, YA!
 
 ### Sir Demian
 Peleador nato. Me gusta discutir de lo que sea con cualquier persona. Me gusta hacer enojar a los pibes del centro de estudiantes. Gran contador de anécdotas. Experto en amenazar por mail. Hago impresoras 3D. Padawan de Agus GS. Cuando sea grande quiero ser como Dante. Si me conviene banco cualquier punto de vista aunque sepa que es el equivocado. Soy un rompehuevos.
