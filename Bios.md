@@ -36,6 +36,10 @@ Cuenta regresiva:
 ### Markos
 Ultra K. Jajajaja. Cactus y Pino por igual. Jajaja. Hincha del Real Madrid. Jajajaja. Respondo a destiempo. Jajajaja
 
+
+Posible remera:
+- Una vez que vengo a clases y no hay
+
 ### El Viejo Wyry
 Me gusta generar suspenso cuando cuento cosas. Estuve un año viviendo en china. Chico Zen. Mi baño no tiene llave. Padre adoptivo de Espinoso. Programo el guaraní en castellano y pongo muchos comentarios.
 
