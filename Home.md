@@ -1,5 +1,15 @@
 # Funcionalidades de Espinoso
 
+* **espi subte**
+
+   Espinoso te muestra el estado de las lineas de subte y premetro
+
+
+* **espi tren _ramal_ _estación_**
+
+   Espinoso te muestra los minutos que falta para que el tren llegue a la estación indicada. Por ahora solo funciona con el ramal **roca**
+
+
 * **espi cine**
 
    Espinoso te muestra las películas que se encuentran en cartelera en el cine.
@@ -126,6 +136,10 @@
 
   Agrego un item al tag mencionado. Si el tag no existe, lo crea
 
+* **[espi] _#tag_ item1 . item2**
+
+   Agrega varios items de una vez. Se deben separar por un punto.
+
 * **[espi] list|listar|show|ver _#tag_**
 
    Te muestra los items dentro del tag especifico
@@ -138,7 +152,9 @@
 
    Elimina todos los items dentro del tag que estas especificando
 
+* **[espi] delete|rm _#tag_ item**
 
+   Elimina el item espefecido del tag mencionado
 
 
 # Telegram Bots Stuffs
