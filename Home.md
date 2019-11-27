@@ -191,12 +191,3 @@
 ## Referencias para poder usar los Emojis
 - https://github.com/spatie/emoji/blob/master/src/Emoji.php
 - http://unicode.org/emoji/charts/full-emoji-list.html
-
-## Correo
-+ user: espinoso.cactus@gmail.com
-+ pass: bubiCurvas
-
-## Instagram
-+ mail: espinoso.cactus@gmail.com
-+ user: espinoso.cactus
-+ pass: bubiCurvas
